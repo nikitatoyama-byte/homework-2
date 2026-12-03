@@ -1,0 +1,93 @@
+.categories{
+    background-color: white
+}
+.categories__card{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) ;
+     gap: 20px;
+  list-style: none;
+  padding-top: 150px;
+}
+.card{
+    background-color: #ffffff;
+  border-radius: 3px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  height: 100%;
+}
+.card__link{
+    display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+  color: #111111;
+}
+.card__footer {
+  padding: 24px 30px;
+  margin-top: auto;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card__title {
+  margin: 0 0 22px; 
+  font-weight: 400; 
+  font-size: 30px;
+  color: inherit;
+}
+
+.card__text {
+  display: inline-flex; 
+  align-items: center;
+  gap: 15px;           
+  font-size: 18px;
+}
+.card:hover .card__footer {
+  background-color: #111111;
+  color: #ffffff;
+}
+@media(max-width:1300px){
+  .categories__card {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    padding-top: 60px;
+  }
+
+  .card__img {
+    height: 160px; /* Уменьшаем высоту картинки под пропорции планшета */
+    padding: 12px;
+  }
+
+  .card__footer {
+    padding: 14px 16px; /* Компактные отступы, чтобы длинные заголовки влезали в одну строку */
+  }
+
+  .card__title {
+    font-size: 16px; /* Уменьшаем шрифт, чтобы "Выпрямители" не переносилось */
+    margin-bottom: 8px;
+  }
+
+  .card__text {
+    font-size: 13px;
+    gap: 8px;
+  }
+
+  .card__text svg {
+    width: 18px;
+    height: auto;
+  }
+}
+.card__img-wrapper {
+  overflow: hidden;
+}
+
+.card__img--large {
+  transform: scale(1.25); /* Увеличивает саму картинку на 25%, съедая лишние белые поля */
+  transform-origin: center;
+}
+.card__img--vacuum {
+  padding: 20px 25px 10px;
+  object-fit: contain;
+  box-sizing: border-box;
+  mix-blend-mode: multiply; /* Убирает легкий серый прямоугольник вокруг пылесоса */
+}
+

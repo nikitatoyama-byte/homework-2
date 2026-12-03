@@ -1,0 +1,15 @@
+@import "./base/fonts.css";
+@import "./base/normalize.css";
+@import "./base/vars.css";
+@import "./base/globals.css";
+@import "./blocks/header.css";
+@import "./blocks/hero.css";
+@import "./blocks/card.css";
+@import "./blocks/experts.css";
+@import "./blocks/advantages.css";
+@import "./blocks/offers.css";
+@import "./blocks/revie.css";
+@import "./blocks/faq.css";
+@import "./blocks/news.css";
+@import "./blocks/contacts.css";
+@import "./blocks/footer.css";

@@ -1,0 +1,104 @@
+.header{
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  padding: 16px 0;
+  padding-top: 40px;
+  padding-bottom: 24px;
+  margin-left: 0;
+  background-color: black;
+  z-index: 100;
+  
+}
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1360px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;          /* Защитный отступ от края экрана, чтобы корзина не прилипала к границе */
+  box-sizing: border-box;   /* Чтобы padding считался внутрь ширины, а не распирал её */
+}
+.header__container > a:last-child,
+.header__container > button:last-child {
+  flex-shrink: 0;
+}
+.menu__item{
+  display: flex;
+  align-items: center;
+}
+.header__logo{
+  margin-right: 80px;
+   flex-shrink: 0;  
+}
+.header__menu{
+   display: flex;
+  align-items: center;
+  justify-content: space-between;
+    flex-grow: 1;
+  gap: 30px;
+  padding-right: 50px;
+}
+.menu__list{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.menu__link{
+  white-space: nowrap;
+  color:white;
+  font-size: 20px;
+  transition: 0.2s;
+  
+}
+.header__cart {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.menu__link:hover{
+  color: var(--accent-color);
+}
+@media (max-width: 1330px) {
+  .header__logo {
+    margin-right: 20px;
+  }
+
+  .header__menu {
+    padding-right: 20px; 
+  }
+
+  .menu__list {
+    gap: 16px;
+  }
+
+  .menu__link {
+    font-size: 15px;
+  }
+}
+@media (max-width: 1060px) {
+  .header {
+    height: auto;
+    padding: 15px 0;
+  }
+
+  .header__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .header__menu {
+    display: none;
+  }
+
+  .header__logo img {
+    width: 130px;
+    height: auto;
+  }
+}
